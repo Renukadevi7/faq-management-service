@@ -1,0 +1,19 @@
+CREATE DATABASE IF NOT EXISTS testDb;
+CREATE TABLE faq (
+    id BIGINT NOT NULL AUTO_INCREMENT,
+    answer VARCHAR(500),
+    category VARCHAR(255),
+    question VARCHAR(255),
+    PRIMARY KEY (id)
+);
+INSERT INTO faq (id, answer, category, question) VALUES
+(1, 'Java is a platform-independent, object-oriented programming language.', 'Java', 'What is Java?'),
+(2, 'JVM executes Java bytecode.', 'Java', 'What is JVM?'),
+(3, 'JDK provides tools to develop Java applications.', 'Java', 'What is JDK?'),
+(4, 'JRE provides the environment to run Java applications.', 'Java', 'What is JRE?'),
+(5, 'Inheritance allows one class to acquire properties and behaviors of another class.', 'Java', 'What is inheritance?'),
+(6, 'Polymorphism allows one interface to have multiple implementations.', 'Java', 'What is polymorphism?'),
+(7, 'Encapsulation bundles data and methods within a single class.', 'Java', 'What is encapsulation?'),
+(8, 'Abstraction hides implementation details and exposes only functionality.', 'Java', 'What is abstraction?'),
+(9, 'HashMap stores data in key-value pairs.', 'Java', 'What is a HashMap?'),
+(10, 'Spring Boot simplifies Spring application development.', 'Spring Boot', 'What is Spring Boot?');
